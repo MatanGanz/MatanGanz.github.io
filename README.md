@@ -1,16 +1,17 @@
 # Matan Ganz: personal website
 
-Plain HTML and CSS. There is nothing to install or build.
+Plain HTML, CSS and JavaScript. There is nothing to install or build.
 
 | File | What it is |
 |---|---|
 | `index.html` | All the words and sections |
 | `styles.css` | Colours, fonts and layout (colours are at the top) |
-| `assets/` | Pictures, and your public resume PDF |
+| `script.js` | The moving picture and the menu highlight |
+| `assets/` | Site icon, your public resume PDF, and any pictures you add |
 
-## Before you publish
+## Common updates
 
-Replace the portrait: search `index.html` for `PLACEHOLDER`.
+To add your photo, search `index.html` for `TO ADD YOUR PHOTO`.
 
 Certifications are hidden until you have one. Search for `WHEN YOU EARN A CERTIFICATION`.
 
@@ -22,11 +23,10 @@ To add a project, copy the block marked `TO ADD A PROJECT`. To add a job, use `T
 
 Double-click `index.html`.
 
-## Publish free with GitHub Pages
+## Publish changes
 
-1. Sign in to GitHub and create a **public** repository named `MatanGanz.github.io`.
-2. Choose **uploading an existing file**, drag in `index.html`, `styles.css`, `README.md` and the `assets` folder, then commit.
-3. Open **Settings > Pages**. Under **Branch**, choose `main` and `/ (root)`, then save.
-4. After a few minutes the site is live at `https://matanganz.github.io`.
+The live site is https://matanganz.github.io
 
-To update it later, upload the changed files again. You can connect your own domain on the same Pages screen.
+1. Open GitHub Desktop and choose this repository.
+2. Write a short summary of what changed and click **Commit to main**. Skip this if there are no changes listed.
+3. Click **Push origin**. The live site updates in a few minutes.

@@ -5,21 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Matan Ganz | AI and Business at Northeastern</title>
 <meta name="description" content="Matan Ganz studies Artificial Intelligence and Business Administration at Northeastern University in Boston and is open to co-ops and jobs in consulting, AI optimization, and product and data.">
+<link rel="canonical" href="https://matanganz.github.io/">
 <meta property="og:title" content="Matan Ganz">
 <meta property="og:description" content="AI and business student at Northeastern, open to co-ops and jobs.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0c1512">
+<meta property="og:url" content="https://matanganz.github.io/">
+<meta name="theme-color" content="#0a1310">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
-  <a class="name" href="#home">Matan Ganz</a>
+  <a class="name" href="#home"><svg viewBox="0 0 88 48" aria-hidden="true"><path d="M5 43V6l16 20L37 6v37"/><path class="g" d="M80 13a18.500 18.500 0 1 0 2 14H68"/></svg>Matan Ganz</a>
   <nav aria-label="Sections">
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
@@ -32,182 +35,137 @@
 
 <main id="main">
 
-<!-- ========== WELCOME BANNER ========== -->
-<section class="hero" id="home">
-  <img class="scene" src="assets/boston-dusk.svg" alt="Illustration of the Zakim Bridge and Boston skyline at dusk">
-  <div class="intro">
-    <h1>Matan Ganz</h1>
-    <p class="lead">I study Artificial Intelligence and Business Administration at Northeastern University in Boston.</p>
-    <p>I'm open to co-ops and job offers in consulting, AI optimization, and product and data.</p>
+<!-- ========== WELCOME ========== -->
+<section class="part hero" id="home">
+  <div>
+    <p class="open">Open to co-ops and job offers</p>
+    <h1>Matan <br>Ganz</h1>
+    <p class="lead">I study AI and business at Northeastern University, class of 2030. I want to work where the two meet.</p>
     <div class="actions">
       <a class="btn" href="mailto:gmatan613@gmail.com">Email me</a>
-      <a class="btn line" href="#resume">See my resume</a>
+      <a class="btn line" href="assets/matan-ganz-resume.pdf" target="_blank">View resume</a>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/matan-ganz-270935329/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/MatanGanz" target="_blank" rel="noopener">GitHub</a>
+      </p>
     </div>
-    <p class="links">
-      <a href="https://www.linkedin.com/in/matan-ganz-270935329/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/MatanGanz" target="_blank" rel="noopener">GitHub</a>
-    </p>
   </div>
+  <!-- The moving picture. script.js draws it and changes its shape for each section. -->
+  <canvas id="picture" aria-hidden="true"></canvas>
+  <dl class="stats">
+    <div><dd>70+</dd><dt>ads made at Minute Media</dt></div>
+    <div><dd>16</dd><dt>campers mentored</dt></div>
+    <div><dd>2</dd><dt>languages spoken</dt></div>
+  </dl>
 </section>
 
 <!-- ========== ABOUT ========== -->
-<section class="band about" id="about">
-  <!-- PLACEHOLDER: replace assets/portrait-placeholder.svg with your photo, and update the alt text -->
-  <img src="assets/portrait-placeholder.svg" alt="Placeholder for a portrait of Matan Ganz" width="800" height="1000" loading="lazy">
-  <div>
-    <h2>About me</h2>
-    <p class="lead">I'm from Boston, and I'm studying AI and business together because I want to work where the two meet.</p>
-    <p>This site is where I keep my projects, experience and resume. I'll add to it as I go through my degree.</p>
-    <h3>What I'm looking for</h3>
-    <dl class="focus">
-      <div><dt>Consulting</dt><dd>Helping a business work out where AI is useful, and where it isn't.</dd></div>
-      <div><dt>AI optimization</dt><dd>Making AI tools and the work around them faster, cheaper or more accurate.</dd></div>
-      <div><dt>Product and data</dt><dd>Using data to decide what to build and to check whether it worked.</dd></div>
-    </dl>
-  </div>
+<section class="part" id="about">
+  <h2>About me</h2>
+  <!-- TO ADD YOUR PHOTO: save it in assets, then move this line out of the comment.
+  <img class="portrait" src="assets/matan-ganz.jpg" alt="Matan Ganz" width="800" height="1000">
+  -->
+  <p class="lead">I'm from Boston. Before college, I made ads for a global sports media company in Tel Aviv. Now I'm learning Python alongside my degree.</p>
+  <h3 class="sub">What I'm looking for</h3>
+  <dl class="focus">
+    <div><dt>Consulting</dt><dd>Helping a business work out where AI is useful, and where it isn't.</dd></div>
+    <div><dt>AI optimization</dt><dd>Making AI tools and the work around them faster, cheaper or more accurate.</dd></div>
+    <div><dt>Product and data</dt><dd>Using data to decide what to build and to check whether it worked.</dd></div>
+  </dl>
 </section>
 
 <!-- ========== PROJECTS ========== -->
-<section class="band green" id="projects">
+<section class="part" id="projects">
   <h2>Projects</h2>
-
-  <article class="project">
-    <div class="window" aria-hidden="true">
-      <div class="bar"><i></i><i></i><i></i></div>
-      <div class="shot"><img src="assets/boston-dusk.svg" alt=""><b>Matan Ganz</b></div>
-    </div>
-    <div>
+  <div class="stack">
+    <!-- TO ADD A PROJECT: copy one whole <article> block, paste it above this one and change the words. -->
+    <article class="card">
       <h3>This website</h3>
-      <p>I needed one place to show employers my work. I set the goals, content and direction, and built the site with Claude Code, an AI coding tool.</p>
-      <p>It's plain HTML and CSS, so it loads quickly, works on phones and is easy to update.</p>
-      <ul class="tags"><li>HTML</li><li>CSS</li><li>Claude Code</li></ul>
-    </div>
-  </article>
-
-  <!-- TO ADD A PROJECT: copy this block, paste it below this comment, and fill it in.
-  <article class="project">
-    <img src="assets/your-image.jpg" alt="What the image shows" loading="lazy">
-    <div>
-      <h3>Project name</h3>
-      <p>The problem, what you built, and the result.</p>
-      <ul class="tags"><li>Python</li><li>Tool</li></ul>
-      <p><a href="https://github.com/MatanGanz/repo-name">View the code</a></p>
-    </div>
-  </article>
-  -->
-
-  <p class="more">More projects will appear here as I finish them. <a href="https://github.com/MatanGanz" target="_blank" rel="noopener">Follow along on GitHub</a></p>
+      <p>One place for employers to see my work. I set the goals, content and direction, and built it with Claude Code, an AI coding tool.</p>
+      <details><summary>How it works</summary><p>The picture beside each section is drawn live from thousands of points that rearrange as you scroll. There are no frameworks or libraries, so the page stays small and quick to load.</p></details>
+      <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Claude Code</li></ul>
+      <p class="links"><a href="https://github.com/MatanGanz/MatanGanz.github.io" target="_blank" rel="noopener">View the code</a></p>
+    </article>
+    <p class="quiet">More projects will appear here as I finish them.</p>
+  </div>
 </section>
 
 <!-- ========== EXPERIENCE ========== -->
-<section class="band" id="experience">
-  <h2>Education and experience</h2>
-  <ol class="history">
-    <li>
-      <p class="when">Graduating 2030</p>
-      <div>
-        <h3>Northeastern University</h3>
-        <p>Artificial Intelligence &amp; Business Administration</p>
-        <p class="quiet">Boston, Massachusetts</p>
-      </div>
-    </li>
-    <!-- TO ADD A ROLE: copy one whole <li> block below and change the words. Newest goes first. -->
-    <li>
+<section class="part" id="experience">
+  <h2>Experience</h2>
+  <div class="stack">
+    <!-- TO ADD A ROLE: copy one whole <article> block and change the words. Newest goes first. -->
+    <article class="card">
       <p class="when">Aug 2025 – Dec 2025</p>
-      <div>
-        <h3>Social Media Designer</h3>
-        <p class="quiet">Minute Media, Tel Aviv, Israel</p>
-        <ul class="points">
-          <li>Created 70+ Facebook ads with Canva AI for a global sports media company, supporting audience growth and fan engagement</li>
-          <li>Produced ad campaigns in Meta Ads Manager as part of a digital marketing team</li>
-          <li>Managed the ad creation workflow and checked in regularly with a supervisor on goals and performance</li>
-        </ul>
-      </div>
-    </li>
-    <li>
+      <h3>Social Media Designer</h3>
+      <p class="quiet">Minute Media, Tel Aviv, Israel</p>
+      <ul class="points"><li>Created 70+ Facebook ads with Canva AI for a global sports media company, supporting audience growth and fan engagement</li><li>Produced ad campaigns in Meta Ads Manager as part of a digital marketing team</li><li>Managed the ad creation workflow and checked in regularly with a supervisor on goals and performance</li></ul>
+      <ul class="chips"><li>Canva AI</li><li>Meta Ads Manager</li><li>Canva</li></ul>
+    </article>
+    <article class="card">
       <p class="when">July 2025</p>
-      <div>
-        <h3>Camp Counselor</h3>
-        <p class="quiet">Camp Ramah, Conover, Wisconsin</p>
-        <ul class="points">
-          <li>Supervised and mentored a cabin of 16 campers ages 14–15</li>
-          <li>Led daily group activities, educational discussions, and special programs for holidays and events</li>
-        </ul>
-      </div>
-    </li>
-    <li>
+      <h3>Camp Counselor</h3>
+      <p class="quiet">Camp Ramah, Conover, Wisconsin</p>
+      <details><summary>What I did</summary><ul class="points"><li>Supervised and mentored a cabin of 16 campers ages 14–15</li><li>Led daily group activities, educational discussions, and special programs for holidays and events</li></ul></details>
+    </article>
+    <article class="card">
       <p class="when">Aug 2024</p>
-      <div>
-        <h3>Sports Counselor</h3>
-        <p class="quiet">Camp Moshava, Indian Orchard, Pennsylvania</p>
-        <ul class="points">
-          <li>Organized and ran daily sports activities for campers, from setup through cleanup</li>
-        </ul>
-      </div>
-    </li>
-    <li>
+      <h3>Sports Counselor</h3>
+      <p class="quiet">Camp Moshava, Indian Orchard, Pennsylvania</p>
+      <details><summary>What I did</summary><ul class="points"><li>Organized and ran daily sports activities for campers, from setup through cleanup</li></ul></details>
+    </article>
+    <article class="card">
       <p class="when">July 2021 – Apr 2023</p>
-      <div>
-        <h3>Ice Cream Scooper and Barista</h3>
-        <p class="quiet">JP Licks, Newton Centre, Massachusetts</p>
-        <ul class="points">
-          <li>Trained new hires on store procedures, customer service standards, and equipment</li>
-          <li>Served a high volume of customers during 8–9 hour shifts</li>
-        </ul>
-      </div>
-    </li>
-  </ol>
+      <h3>Ice Cream Scooper and Barista</h3>
+      <p class="quiet">JP Licks, Newton Centre, Massachusetts</p>
+      <details><summary>What I did</summary><ul class="points"><li>Trained new hires on store procedures, customer service standards, and equipment</li><li>Served a high volume of customers during 8–9 hour shifts</li></ul></details>
+    </article>
+  </div>
+  <h3 class="sub">Education</h3>
+  <article class="card">
+    <p class="when">Graduating 2030</p>
+    <h3>Northeastern University</h3>
+    <p class="quiet">Artificial Intelligence &amp; Business Administration</p>
+  </article>
 </section>
 
-<!-- ========== SKILLS AND LANGUAGES ========== -->
-<section class="band pair">
-  <div id="skills">
-    <h2>Skills</h2>
-    <ul class="tags"><li>Python</li><li>Canva AI</li><li>Claude Code</li><li>Meta Ads Manager</li><li>Canva</li><li>PowerPoint</li></ul>
+<!-- ========== SKILLS ========== -->
+<section class="part" id="skills">
+  <h2>Skills</h2>
+  <div class="groups">
+    <div><h3>AI tools</h3><ul class="chips"><li>Canva AI</li><li>Claude Code</li></ul></div>
+    <div><h3>Programming</h3><ul class="chips"><li>Python</li></ul></div>
+    <div><h3>Marketing and design</h3><ul class="chips"><li>Meta Ads Manager</li><li>Canva</li><li>PowerPoint</li></ul></div>
+    <div><h3>Languages</h3><ul class="chips"><li>English, native</li><li>Hebrew, conversational</li></ul></div>
+    <!-- WHEN YOU EARN A CERTIFICATION: move this line out of the comment and fill it in.
+    <div><h3>Certifications</h3><ul class="chips"><li>Certification name, issuer, year</li></ul></div>
+    -->
   </div>
-  <div>
-    <h2>Languages</h2>
-    <ul class="tags"><li>English, native</li><li>Hebrew, conversational</li></ul>
-  </div>
-  <!-- WHEN YOU EARN A CERTIFICATION: move this block out of the comment and fill it in. Then add
-       <a href="#certifications">Certifications</a> to the menu at the top, after Skills.
-  <div id="certifications">
-    <h2>Certifications</h2>
-    <ul class="certs"><li><h3>Certification name</h3><p>Issuer, year</p></li></ul>
-  </div>
-  -->
 </section>
 
 <!-- ========== RESUME ========== -->
-<section class="band green resume" id="resume">
-  <div>
-    <h2>Resume</h2>
-    <!-- To update: replace assets/matan-ganz-resume.pdf with a new PDF of the same name. Leave your phone number off it. -->
-    <p class="lead">One page covering my education, skills and experience.</p>
-    <a class="btn" href="assets/matan-ganz-resume.pdf" download="Matan_Ganz_Resume.pdf">Download resume (PDF)</a>
-  </div>
-  <div class="paper" aria-hidden="true">
-    <b>Matan Ganz</b><i></i><i class="s"></i>
-    <em></em><i></i><i></i><i class="m"></i>
-    <em></em><i></i><i class="m"></i><i></i><i class="s"></i>
-    <em></em><i></i><i class="m"></i>
+<section class="part" id="resume">
+  <h2>Resume</h2>
+  <!-- To update: replace assets/matan-ganz-resume.pdf with a new PDF of the same name. Leave your phone number off it. -->
+  <p class="lead">One page covering my education, skills and experience.</p>
+  <div class="actions">
+    <a class="btn" href="assets/matan-ganz-resume.pdf" download="Matan_Ganz_Resume.pdf">Download PDF</a>
+    <a class="btn line" href="assets/matan-ganz-resume.pdf" target="_blank">Open in browser</a>
   </div>
 </section>
 
 <!-- ========== CONTACT ========== -->
-<section class="band contact" id="contact">
+<section class="contact" id="contact">
   <h2>Hiring for a co-op or a job? Let's talk.</h2>
-  <div>
-    <a class="mail" href="mailto:gmatan613@gmail.com">gmatan613@gmail.com</a>
-    <p class="links">
-      <a href="https://www.linkedin.com/in/matan-ganz-270935329/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/MatanGanz" target="_blank" rel="noopener">GitHub</a>
-    </p>
-  </div>
+  <a class="mail" href="mailto:gmatan613@gmail.com">gmatan613@gmail.com</a>
+  <p class="links">
+    <a href="https://www.linkedin.com/in/matan-ganz-270935329/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/MatanGanz" target="_blank" rel="noopener">GitHub</a>
+  </p>
 </section>
 </main>
 
-<footer class="band foot">
+<footer class="foot">
   <p>Matan Ganz, Boston, Massachusetts</p>
   <a href="#home">Back to top</a>
 </footer>
